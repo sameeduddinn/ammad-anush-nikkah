@@ -1,0 +1,11 @@
+node_modules/
+preview/
+reference/
+
+# Client source media dropped in the project root (full songs, reference videos, voice notes).
+# Never published; the card uses assets/music.mp3.
+/*.mp3
+/*.mp4
+/*.ogg
+/*.opus
+/*.m4a

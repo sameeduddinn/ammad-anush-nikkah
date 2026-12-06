@@ -1,0 +1,9 @@
+{
+  "name": "ammad-anush-nikkah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nikkah invitation: Ammad & Anush",
+  "scripts": {
+    "pack": "node tools/pack.cjs"
+  }
+}

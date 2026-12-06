@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nikkah-20261218T110000Z@wedding-invitation
+DTSTAMP:20261206T164236Z
+DTSTART:20261218T110000Z
+DTEND:20261218T130000Z
+SUMMARY:Nikkah · Ammad & Anush
+LOCATION:Quba Masjid\, Quba Masjid Road\, Sector 10\, North Karachi\, Kara
+ chi
+DESCRIPTION:Time: After Asar prayer\nhttps://www.google.com/maps/place/Qub
+ a+Masjid+Rd\,+Sector+10+North+Karachi\,+Karachi\,+Pakistan/@24.9715662\,6
+ 7.0522334\,17z/data=!3m1!4b1!4m6!3m5!1s0x3eb340f15a3113c3:0x25b75acbbc657
+ 1df!8m2!3d24.9715614!4d67.0548083!16s%2Fg%2F11sx_zzqt2
+END:VEVENT
+END:VCALENDAR
