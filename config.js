@@ -57,7 +57,7 @@
     },
     ur: {
       groom: 'عماد', groomFull: 'محمد عماد وسیم', groomRelation: 'فرزندِ', groomParents: 'محمد وسیم',
-      bride: 'انوش', brideFull: 'انوش رشید', brideRelation: 'دخترِ', brideParents: 'محمد راشد خان (مرحوم)',
+      bride: 'انوش', brideFull: 'انوش راشد', brideRelation: 'دخترِ', brideParents: 'محمد راشد خان (مرحوم)',
       coverSubtitle: 'دعوتِ شادی',
       together: 'اہلِ خانہ کے ہمراہ',
       request: 'آپ کو تقریبِ عروسی میں\nشرکت کی دعوت دیتے ہیں',
